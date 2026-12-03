@@ -202,6 +202,8 @@ Utilisez des noms de variables et de fonctions explicites, une indentation cohé
 
 Votre programme doit pouvoir être compilé et exécuté à l'aide d'un compilateur C. Une version fonctionnant uniquement dans le terminal est suffisante pour obtenir la note maximale.
 
+(TODO REVIEW: gather everything about 1p / 2p, and add this tutorial for ai: https://bjc.berkeley.edu/bjc-r/cur/programming/5-algorithms/6-tic-tac-toe/4-making-computer-player-strategic.html, it can be first play against a random placing bot, then this logic strategic robot v2!). Remember to update the grading accordingly with all the given update in your document from me!)
+
 ## 4. Tests du programme
 
 Avant de rendre votre projet, assurez-vous de pouvoir reproduire les situations suivantes :
@@ -242,7 +244,6 @@ Une fois les fonctionnalités obligatoires opérationnelles, vous pouvez dévelo
 Quelques pistes possibles :
 
 - Une interface dans le terminal plus soignée, avec des couleurs ou des animations.
-- Un mode solo contre l'ordinateur, avec différents niveaux de difficulté.
 - Un tableau des scores conservant le nombre de victoires, de défaites et de matchs nuls au fil des parties.
 - Un mode tournoi ou une série de parties en deux manches gagnantes.
 - Un système de replay permettant de rejouer visuellement les coups précédents, un par un.
@@ -250,26 +251,29 @@ Quelques pistes possibles :
 - Un nouveau mode de jeu, une grille plus grande ou une variante originale du morpion.
 - Une interface graphique utilisant une bibliothèque comme raylib (niveau avancé, entièrement facultatif).
 
-Ces idées ne sont que des exemples. Vous êtes encouragés à imaginer vos propres fonctionnalités. Votre bonus doit se distinguer de celui des autres étudiants : si plusieurs étudiants choisissent le même concept général, chacun devra personnaliser son implémentation ou ses mécaniques de jeu plutôt que de proposer une fonctionnalité identique.
+Ces idées ne sont que des exemples. 
 
-Vous devrez être capables de présenter votre bonus et d'expliquer comment vous l'avez réalisé.
+Vous êtes encouragés à imaginer vos propres fonctionnalités. Votre bonus doit se distinguer de celui des autres étudiants.
 
-Les points bonus seront attribués en fonction de l'originalité, du bon fonctionnement et de votre compréhension de la fonctionnalité, et non uniquement en fonction de sa complexité. Jusqu'à 2 points pourront être ajoutés à la note de base, la note finale étant plafonnée à 20/20. Aucune bibliothèque externe n'est nécessaire pour réaliser les fonctionnalités obligatoires.
 
-## 7. Travail individuel et utilisation de l'intelligence artificielle
 
-Il s'agit de votre premier projet de programmation. Vous devez concevoir et réaliser votre propre solution. Il n'est pas attendu que vous écriviez un code parfait ou que vous sachiez tout faire dès le départ. Expérimenter, faire des erreurs, tester et déboguer font partie de l'apprentissage.
+## 7. Travail (pas) individuel et utilisation de l'intelligence artificielle
 
-Vous pouvez consulter les supports de cours, la documentation et d'autres ressources pédagogiques. Vous pouvez utiliser une intelligence artificielle comme outil d'apprentissage pour comprendre une notion, interpréter une erreur de compilation ou obtenir un indice. En revanche, ne demandez pas à une IA de générer votre projet ou de programmer ses fonctionnalités à votre place. Ne rendez pas de code que vous n'êtes pas capables d'expliquer.
+(TODO REVIEW: il faut qu'il fasse le projet par groupe de 2 en s'assurant de s'être bien inscrit sur l'Excel qui reprend tous les groupes. Si ce n'est pas le cas, ils doivent me contacter durant le cours à ce sujet ou consulter leur délégué + en vue des circonstances spéciales de cette année, il y aura une soutenance à la fin du semestre (donc il faudra un support de présentation, son code...).
+
+(TODO REVIEW: je pense que préciser qu'utiliser GitHub est très recommandé pour le projet, c'est un premier pas !)
+
+Il n'est pas attendu que vous écriviez un code parfait ou que vous sachiez tout faire dès le départ. Expérimenter, faire des erreurs, tester et déboguer font partie de l'apprentissage.
+
+Vous pouvez consulter les supports de cours, la documentation et d'autres ressources pédagogiques. 
+
+Vous pouvez utiliser une intelligence artificielle comme outil d'apprentissage pour comprendre une notion, interpréter une erreur de compilation ou obtenir un indice. En revanche, ne demandez pas à une IA de générer votre projet ou de programmer ses fonctionnalités à votre place. Ne rendez pas de code que vous n'êtes pas capables d'expliquer.
 
 Lors de l'évaluation, il pourra vous être demandé d'expliquer une partie de votre code, de simuler manuellement le déroulement d'une partie, de justifier le fonctionnement de votre solution ou de réaliser une petite modification de votre programme. La démonstration et la compréhension de votre code font partie de votre note.
 
-**Un programme simple que vous avez réalisé et que vous comprenez vaut mieux qu'un programme complexe que vous êtes incapables d'expliquer.**
 
 ## 8. Rendu du projet
 
-Rendez l'ensemble des fichiers sources (`.c` et, le cas échéant, `.h`) nécessaires à la compilation et à l'exécution de votre projet. Ajoutez un court fichier `README.md` expliquant comment compiler et lancer le jeu, présentant les fonctionnalités supplémentaires et signalant les éventuelles limitations connues. Si vous utilisez une bibliothèque externe pour un bonus, indiquez également les instructions d'installation et de compilation.
+Rendez l'ensemble des fichiers sources (`.c` et, le cas échéant, `.h`) nécessaires à la compilation et à l'exécution de votre projet. Ajoutez un court fichier `README.md` expliquant comment compiler et lancer le jeu, présentant les fonctionnalités supplémentaires et signalant les éventuelles limitations connues. \
+Si vous utilisez une bibliothèque externe pour un bonus, indiquez également les instructions d'installation et de compilation.
 
-Avant de rendre votre projet, vérifiez que votre programme compile, que toutes les mécaniques de jeu obligatoires fonctionnent et que vous êtes capables d'expliquer votre propre implémentation.
-
-**Amusez-vous à développer votre jeu et appropriez-vous ce projet !**
